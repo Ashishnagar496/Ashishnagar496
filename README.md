@@ -10,7 +10,7 @@ I write up what I learn from labs, CTFs, and home-lab projects — and build sma
 - **Platforms I practice on:** TryHackMe, PortSwigger Academy, Splunk, Wazuh, Microsoft Sentinel
 
 ## Featured Portfolio
-- **[soc-analyst-portfolio](https://github.com/Ashishnagar496/soc-analyst-portfolio)** — SOC & blue-team portfolio:
+- **[SOC-Analyst-Portfolio](https://github.com/Ashishnagar496/SOC-Analyst-Portfolio)** — SOC & blue-team portfolio:
   - **Projects:** Azure Honeypot (Microsoft Sentinel), Email IOC Extractor (Python)
   - **Labs:** Wazuh Endpoint Security Home Lab
   - **Detection Engineering:** YARA detection rules
